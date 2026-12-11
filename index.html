@@ -29,7 +29,7 @@ a{color:inherit;text-decoration:none}
 .stage{position:relative;width:1440rem;flex:none}
 .stage--home{height:1024rem}
 .stage--about{height:auto;padding:195rem 0 370rem}
-.stage--projects{height:5459rem}
+.stage--projects{height:6466rem}
 .stage--connect{width:1077rem;height:620rem}
 .deco{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .deco__img{position:absolute;height:auto;aspect-ratio:1/1}
@@ -106,7 +106,7 @@ a{color:inherit;text-decoration:none}
 .slide__insights h4{font-size:var(--fs-sm);font-weight:400;color:var(--c-blue-bottom);margin-bottom:8rem}
 .slide__insights ul{list-style:none;display:grid;gap:12rem}
 .slide__insights li{padding-left:22rem;border-left:8rem solid var(--c-proj-b)}
-.bar{position:absolute;left:95rem;top:5107rem;width:1251rem;height:80rem;display:flex;align-items:center;padding-left:31rem;background:var(--c-card);border-radius:var(--radius);box-shadow:0 var(--sp-1) 4rem var(--c-shadow)}
+.bar{position:absolute;left:95rem;top:6114rem;width:1251rem;height:80rem;display:flex;align-items:center;padding-left:31rem;background:var(--c-card);border-radius:var(--radius);box-shadow:0 var(--sp-1) 4rem var(--c-shadow)}
 .stage--projects .btn-close{left:1373rem;top:-7rem}
 
 /* connect */
@@ -300,7 +300,18 @@ a{color:inherit;text-decoration:none}
     <div class="deco" data-deco="stars-tall" aria-hidden="true"></div>
     <h2 class="title">projects</h2>
 
-    <article class="slide" style="top:171rem;--h:781rem;--shot-top:108rem;--copy-top:307rem">
+    <article class="slide slide--rps" style="top:171rem;--h:927rem;--shot-top:108rem;--copy-top:307rem">
+      <div class="slide__card"></div>
+      <h3 class="slide__title">Rock-Paper-Scissors Web Game (Personal Project)</h3>
+      <div class="slide__shots">
+      <img class="slide__shot" loading="lazy" style="left:24rem" src="assets/rps-1.jpg" alt="Rock-Paper-Scissors game start screen with pixel art rock, paper and scissors buttons">
+      <img class="slide__shot" loading="lazy" style="left:443rem" src="assets/rps-2.jpg" alt="Rock-Paper-Scissors game showing Player Wins in green with the score">
+      <img class="slide__shot" loading="lazy" style="left:862rem" src="assets/rps-3.jpg" alt="Rock-Paper-Scissors game showing Computer Wins in orange with the score">
+      </div>
+      <div class="copy"><p>A browser game where the player competes against a randomized computer opponent. Each round shows both choices, a color-coded result (green for a win, orange for a loss, white for a tie) and a live score. All the pixel art characters were drawn by me.</p><p>What I Did:<br>Built the game with HTML, CSS and JavaScript. The computer picks its move with Math.floor(Math.random() * 3), used as an index into the list of choices, and the winner is decided by comparing both choices with the game rules. I designed the rock, paper and scissors characters in Piskel and deployed the site on Vercel.</p><p>Play it here: <a href="https://rockpaperscissorsweb-orcin.vercel.app/" target="_blank" rel="noopener">https://rockpaperscissorsweb-orcin.vercel.app/</a></p><p>Repository: <a href="https://github.com/justinejingga/rock-paper-scissors" target="_blank" rel="noopener">https://github.com/justinejingga/rock-paper-scissors</a></p></div>
+    </article>
+
+    <article class="slide" style="top:1178rem;--h:781rem;--shot-top:108rem;--copy-top:307rem">
       <div class="slide__card" style="bottom:63rem;box-shadow:0 8rem 4rem var(--c-line)"></div>
       <h3 class="slide__title">Face Recognition-Based Website (Group Project)</h3>
       <div class="slide__shots">
@@ -311,7 +322,7 @@ a{color:inherit;text-decoration:none}
       <div class="copy"><p>A group project that implements facial recognition for user authentication. Users can register by scanning their faces, which are then used to recognize and authenticate them during subsequent login attempts.</p><p>My Contribution:<br>Developed the website's front-end interface using HTML and CSS, focusing on the layout and styling of the website's pages.</p><p>Repository: <a href="https://github.com/priyahita/FaceRecognition" target="_blank" rel="noopener">https://github.com/priyahita/FaceRecognition</a></p></div>
     </article>
 
-    <article class="slide" style="top:952rem;--h:898rem;--shot-top:108rem;--copy-top:307rem">
+    <article class="slide" style="top:1959rem;--h:898rem;--shot-top:108rem;--copy-top:307rem">
       <div class="slide__card"></div>
       <h3 class="slide__title">AI based PPE Detection In Work Area (Group Project)</h3>
       <div class="slide__shots">
@@ -321,7 +332,7 @@ a{color:inherit;text-decoration:none}
       <div class="copy"><p>This group project was inspired by news reports of accidents at construction sites. The website provides an interface for monitoring construction site safety using live camera or CCTV footage, as well as image uploads for object detection. The system is designed to identify construction workers and safety equipment, such as helmets and safety vests, to support safety monitoring.</p><p>My Contribution:<br>Developed and trained a Computer Vision model using a pretrained YOLO architecture and the provided dataset to detect construction workers and safety equipment. Worked on model training to enable automated object detection for construction site safety monitoring.</p><p>Repository link: <a href="https://github.com/priyahita/YOLO_For_ppe_detection" target="_blank" rel="noopener">https://github.com/priyahita/YOLO_For_ppe_detection</a></p></div>
     </article>
 
-    <article class="slide" style="top:1929rem;--h:934rem;--shot-top:147rem;--copy-top:362rem">
+    <article class="slide" style="top:2936rem;--h:934rem;--shot-top:147rem;--copy-top:362rem">
       <div class="slide__card"></div>
       <h3 class="slide__title" style="text-align:left">Breast Cancer Support and Detection Website (Group Project)</h3>
       <div class="slide__shots">
@@ -332,7 +343,7 @@ a{color:inherit;text-decoration:none}
       <div class="copy"><p>This group project involved developing a medical website focused on breast cancer awareness and support. The platform integrates several features, including appointment booking, an online pharmacy, a Computer Vision-based mammogram classification system, and a chatbot to help users learn more about breast cancer.</p><p>My Contribution:<br>Developed and trained a Computer Vision model using the ResNet18 architecture to classify breast mammogram images as benign or malignant. The model was integrated into the website to provide image-based classification as part of the platform's breast cancer support features.</p><p>Repository: <a href="https://github.com/tiffieszn/Breast-Cancer-Detector-mammograms-.git" target="_blank" rel="noopener">https://github.com/tiffieszn/Breast-Cancer-Detector-mammograms-.git</a> , <a href="https://github.com/priyahita/Website_CrCenter_Health-Website" target="_blank" rel="noopener">https://github.com/priyahita/Website_CrCenter_Health-Website</a></p></div>
     </article>
 
-    <article class="slide" style="top:2944rem;--h:781rem;--shot-top:108rem;--copy-top:307rem">
+    <article class="slide" style="top:3951rem;--h:781rem;--shot-top:108rem;--copy-top:307rem">
       <div class="slide__card" style="top:7rem;bottom:30rem"></div>
       <h3 class="slide__title">AI-Powered Book Discovery Platform (Group Project)</h3>
       <div class="slide__shots">
@@ -343,7 +354,7 @@ a{color:inherit;text-decoration:none}
       <div class="copy"><p>LibrAi is a web-based book discovery and recommendation platform designed to help users explore books based on their interests. The platform allows users to search for book titles, filter books by genre, receive AI-powered book recommendations, and access AI-generated book summaries.</p><p>My Contribution:<br>Contributed to the development of the book search and filtering features, enabling users to find books by title and browse books by genre.</p><p>Repository: <a href="https://github.com/Akmalp292/Hacktiv8" target="_blank" rel="noopener">https://github.com/Akmalp292/Hacktiv8</a></p></div>
     </article>
 
-    <article class="slide slide--data" style="top:3790rem;--h:1245rem;--shot-top:108rem;--copy-top:507rem">
+    <article class="slide slide--data" style="top:4797rem;--h:1245rem;--shot-top:108rem;--copy-top:507rem">
       <div class="slide__card"></div>
       <h3 class="slide__title">Superstore Sales Analysis &amp; Dashboard (Personal Project)</h3>
       <div class="slide__shots">
@@ -363,7 +374,7 @@ a{color:inherit;text-decoration:none}
 
     <div class="bar"><p>And more at my github account: <a href="https://github.com/jungstin3" target="_blank" rel="noopener">https://github.com/jungstin3</a></p></div>
     <button class="btn-close" type="button" data-go="menu" aria-label="Close projects"><span>x</span></button>
-    <button class="btn-next" type="button" data-go="menu" style="left:1221rem;top:5332rem"><span>Back</span></button>
+    <button class="btn-next" type="button" data-go="menu" style="left:1221rem;top:6339rem"><span>Back</span></button>
   </div>
 </section>
 
@@ -412,7 +423,7 @@ a{color:inherit;text-decoration:none}
   document.querySelectorAll('[data-deco]').forEach(function(b){
     var t=b.getAttribute('data-deco');
     if(t==='stars')starSet(b,1440,1024,0);
-    if(t==='stars-tall'){[0,1344,2127,3204,4281].forEach(function(o){starSet(b,1440,5459,o);});}
+    if(t==='stars-tall'){[0,1344,2127,3204,4281,5358].forEach(function(o){starSet(b,1440,6466,o);});}
     if(t==='clouds')cloudSet(b,902,577,1,0,0);
     if(t==='clouds-xl')cloudSet(b,1440,1694,1.4534,-20,0);
     if(t==='clouds-connect')cloudSet(b,1077,620,1.158,0,168);
